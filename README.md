@@ -18,7 +18,7 @@ You need Python 3. No extra packages are required.
    ```
    python server.py
    ```
-   It listens on `localhost:56040`. To connect from other devices, change `host` in `server.py` to the machine's IP address.
+   It listens on `localhost:56040`. To accept clients from other devices, change `host` in `server.py` to `0.0.0.0` (or the machine's IP).
 2. In another terminal (or on another machine), run:
    ```
    python client.py
@@ -30,5 +30,5 @@ You need Python 3. No extra packages are required.
 
 - `server.py`: the server
 - `client.py`: the client
-- `Description Milestone 0.pdf`, `Description Milestone 1.pdf`: the course briefs
+- `Milestone_0_Description.pdf`, `Milestone_1_Description.pdf`: the course briefs
 - `Screenshots/`: test runs with one and two clients

@@ -57,8 +57,8 @@ def send_messages():
 def start_server():
     global client_count
 
-    host = 'localhost'  # Listen on all interfaces (can be changed to a fixed IP for operating on different devices)
-    port = 56040  # Can be adjusted to any usable port
+    host = "localhost"  # Only accepts local connections. Use "0.0.0.0" to accept clients from other devices
+    port = 56040  # Any free port works, but it has to match the one in client.py
 
     server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     
